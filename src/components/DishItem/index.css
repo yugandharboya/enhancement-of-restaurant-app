@@ -1,0 +1,42 @@
+.dish-card {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #ddd;
+  padding: 20px;
+}
+
+.dish-details {
+  width: 70%;
+}
+
+.dish-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.count-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: green;
+  color: white;
+  width: fit-content;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.count-container button {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 16px;
+}
+
+.not-available {
+  color: red;
+}
+
+.custom-text {
+  color: blue;
+}

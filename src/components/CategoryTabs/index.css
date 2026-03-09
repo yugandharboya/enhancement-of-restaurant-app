@@ -1,0 +1,17 @@
+.tabs-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  padding: 10px;
+}
+
+button {
+  border: none;
+  background: transparent;
+  font-size: 14px;
+}
+
+.active-tab {
+  color: red;
+  border-bottom: 2px solid red;
+}
