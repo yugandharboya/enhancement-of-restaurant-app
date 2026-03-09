@@ -1,28 +1,41 @@
-.header {
+.header-container {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 15px;
-  border-bottom: 1px solid rgb(100, 99, 99);
 }
 
-.cart-section {
+.restaurant-name {
+  cursor: pointer;
+}
+
+.header-right {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 20px;
 }
 
-.cart-icon {
+.cart-btn {
+  background: transparent;
+  border: none;
   position: relative;
 }
 
 .cart-count {
   position: absolute;
   top: -8px;
-  right: -8px;
+  right: -10px;
   background: red;
   color: white;
   border-radius: 50%;
   padding: 3px 7px;
   font-size: 12px;
+}
+
+.logout-btn {
+  background-color: #f44336;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  cursor: pointer;
 }

@@ -1,0 +1,29 @@
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-form {
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-form input {
+  padding: 8px;
+}
+
+.login-btn {
+  background-color: #0b69ff;
+  color: white;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.error-msg {
+  color: red;
+}

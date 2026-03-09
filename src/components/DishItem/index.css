@@ -15,22 +15,30 @@
   object-fit: cover;
 }
 
-.count-container {
+.quantity-container {
   display: flex;
   align-items: center;
   gap: 10px;
-  background: green;
+  background-color: green;
   color: white;
   width: fit-content;
   padding: 5px 10px;
   border-radius: 5px;
 }
 
-.count-container button {
-  background: transparent;
+.quantity-container button {
   border: none;
+  background: transparent;
   color: white;
   font-size: 16px;
+}
+
+.add-cart-btn {
+  margin-top: 10px;
+  background-color: orange;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
 }
 
 .not-available {
